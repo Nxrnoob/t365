@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">t365</string>
+    <string name="title_activity_main">t365</string>
+    <string name="package_name">com.t365.app</string>
+    <string name="custom_url_scheme">com.t365.app</string>
+</resources>
